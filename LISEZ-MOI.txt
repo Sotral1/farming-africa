@@ -1,0 +1,20 @@
+FARMING AFRICA — première base PWA configurée
+
+Configuration Firebase Web intégrée à partir des informations fournies.
+Projet Firebase : farming-africa
+Chemin Firestore utilisé : Farms/Farm1
+
+Pour tester :
+1. Décompressez ce ZIP.
+2. Publiez le dossier Farming_Africa_PWA sur un hébergement HTTPS (par exemple Firebase Hosting).
+3. Ouvrez l'adresse publiée dans Chrome Android.
+4. Connectez-vous avec un compte Firebase Authentication existant (email + mot de passe).
+5. Utilisez « Installer l'application » ou « Ajouter à l'écran d'accueil » dans Chrome.
+
+Important :
+- Ce ZIP est une base PWA, pas un APK Android.
+- Le compte doit être autorisé par les règles Firestore. Les règles vues dans vos captures semblent réserver l'accès au propriétaire de la ferme.
+- Vérifiez que le document Farms/Farm1 contient OwnerUid égal à l'UID Firebase du compte administrateur.
+- Ne rendez pas les règles Firestore publiques.
+- La clé apiKey Web est destinée à être intégrée à l'application ; la sécurité repose notamment sur Authentication et les règles Firestore.
+- La gestion avancée des employés, incubation, éclosion, stock, clients et rapports WhatsApp reste à développer.
